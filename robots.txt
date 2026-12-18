@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rose-hartwell.github.io/sitemap.xml
